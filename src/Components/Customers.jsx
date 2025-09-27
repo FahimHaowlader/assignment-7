@@ -18,10 +18,10 @@ const Customers = ({setProgress,setResolved}) => {
             .catch(error => console.error('Error fetching issues:', error));
     },[]);
   return (
-    <div className="flex justify-between px-16 py-5 gap-10 pb-16">
-      <div className="w-[1050px] ">
-        <h1 className="text-3xl font-semibold py-2">Customer Tickets</h1>
-        <div className="grid grid-cols-2 gap-6">
+    <div className="md:flex justify-between px-4 md:px-16 py-3 md:py-5 gap-10 pb-6 md:pb-16">
+      <div className=" md:w-[1050px] ">
+        <h1 className="text-xl md:text-3xl font-semibold py-2">Customer Tickets</h1>
+        <div className="grid md:grid-cols-2 gap-6">
             {issues.map(issue => <Issue key={issue.id} issue={issue} setTasks={setTasks} setProgress={setProgress}  tasks={tasks} />)}
             {/* <Issue/>
             <Issue/>
@@ -85,7 +85,7 @@ const Customers = ({setProgress,setResolved}) => {
                 </div> */}
         </div>
       </div>
-      <div className="w-80 ">
+      <div className="w-72 md:w-80 ">
         <div>
             <h1 className="text-2xl text-gray-600 font-semibold pt-2">Task Status</h1>
             <div className="pb-4">
