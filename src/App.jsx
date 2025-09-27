@@ -6,14 +6,16 @@ import Footer from './Components/Footer'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [progress, setProgress] = useState(0)
+  const [resolved, setResolved] = useState(0)
+
 
   return (
     <>
      <div className='bg-[rgb(245,245,245,1)]'>
      <Header></Header>
-     <Result></Result>
-     <Customers></Customers>
+     <Result progress={progress} resolved={resolved}></Result>
+     <Customers setProgress={setProgress} setResolved={setResolved}></Customers>
      </div>
      <Footer></Footer>
     </>

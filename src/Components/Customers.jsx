@@ -3,16 +3,29 @@ import { CiCalendar } from "react-icons/ci";
 import TaskItem from "./TaskItem"
 import ResolvedItem from "./ResolvedItem";
 
+import { useState,useEffect } from "react";
 
-const Customers = () => {
+
+
+const Customers = ({setProgress,setResolved}) => {
+    const [issues, setIssues] = useState([]);
+    const [tasks, setTasks] = useState([]);
+    const [resolvedItems, setResolvedItems] = useState([]);
+    useEffect(() => {
+        fetch('data.json')
+            .then(response => response.json())
+            .then(data => setIssues(data))
+            .catch(error => console.error('Error fetching issues:', error));
+    },[]);
   return (
     <div className="flex justify-between px-16 py-5 gap-10 pb-16">
       <div className="w-[1050px] ">
         <h1 className="text-3xl font-semibold py-2">Customer Tickets</h1>
         <div className="grid grid-cols-2 gap-6">
+            {issues.map(issue => <Issue key={issue.id} issue={issue} setTasks={setTasks} setProgress={setProgress}  tasks={tasks} />)}
+            {/* <Issue/>
             <Issue/>
-            <Issue/>
-            <Issue/>
+            <Issue/> */}
              {/* <div className="bg-white rounded-md p-4 shadow space-y-2">
                   <div className="flex justify-between items-center">
                   <h1 className="text-lg font-medium line-clamp-1 w-[68%]">Login Issues - Can't Access Account erfergrgfyhfttft </h1>
@@ -74,11 +87,12 @@ const Customers = () => {
       </div>
       <div className="w-80 ">
         <div>
-            <h1 className="text-2xl text-gray-600 font-semibold">Task Status</h1>
+            <h1 className="text-2xl text-gray-600 font-semibold pt-2">Task Status</h1>
             <div className="pb-4">
                 {/* <TaskItem></TaskItem>
                 <TaskItem></TaskItem> */}
-                <p className="py-3 text-gray-500">Select a ticket to add to Task Status</p>
+                {tasks?.length > 0 ? tasks?.map((task, index) => <TaskItem key={index} task={task} setTasks={setTasks} setResolvedItems={setResolvedItems}/>) :
+                <p className="py-3 text-gray-500">Select a ticket to add to Task Status</p>}
 
             </div>
         </div>
@@ -87,7 +101,9 @@ const Customers = () => {
             <div>
                 {/* <ResolvedItem></ResolvedItem>
                 <ResolvedItem></ResolvedItem> */}
-             <p className="py-3 text-gray-500">No resolved tasks yet.</p>
+                  {resolvedItems?.length > 0 ? resolvedItems.map((roslvedtask, index) => <ResolvedItem key={index} roslvedtask={roslvedtask} />) :
+                <p className="py-3 text-gray-500">No resolved tasks yet.</p>}
+             {/* <p className="py-3 text-gray-500">No resolved tasks yet.</p> */}
             </div>
         </div>
 

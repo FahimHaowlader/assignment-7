@@ -1,0 +1,137 @@
+[
+  {
+    "id": 101,
+    "title": "Login issue",
+    "description": "User unable to login with correct credentials.",
+    "customer": "Alice",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "20-09-2025"
+  },
+  {
+    "id": 102,
+    "title": "Payment failure",
+    "description": "Transaction failed during checkout.",
+    "customer": "Bob",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "19-09-2025"
+  },
+  {
+    "id": 103,
+    "title": "Slow website",
+    "description": "Customer reports the site loads slowly on mobile.",
+    "customer": "Charlie",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "18-09-2025"
+  },
+  {
+    "id": 104,
+    "title": "Bug in profile page",
+    "description": "Profile image not updating after upload.",
+    "customer": "Diana",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "17-09-2025"
+  },
+  {
+    "id": 105,
+    "title": "Email notifications not received",
+    "description": "Customer not receiving order confirmation emails.",
+    "customer": "Ethan",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "16-09-2025"
+  },
+  {
+    "id": 106,
+    "title": "Error 500 on checkout",
+    "description": "Server error when proceeding to payment page.",
+    "customer": "Fiona",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "15-09-2025"
+  },
+  {
+    "id": 107,
+    "title": "Forgot password link broken",
+    "description": "Reset password link redirects to 404 page.",
+    "customer": "George",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "14-09-2025"
+  },
+  {
+    "id": 108,
+    "title": "Cart items disappearing",
+    "description": "Products vanish from cart after refreshing the page.",
+    "customer": "Hannah",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "13-09-2025"
+  },
+  {
+    "id": 109,
+    "title": "UI glitch on dashboard",
+    "description": "Graphs overlapping on admin dashboard.",
+    "customer": "Ian",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "12-09-2025"
+  },
+  {
+    "id": 110,
+    "title": "Search not returning results",
+    "description": "Search query always returns empty results.",
+    "customer": "Jenny",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "11-09-2025"
+  },
+  {
+    "id": 111,
+    "title": "Mobile app crash",
+    "description": "App crashes on startup for Android v13.",
+    "customer": "Kyle",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "10-09-2025"
+  },
+  {
+    "id": 112,
+    "title": "Discount code not applied",
+    "description": "Coupon code not reducing price at checkout.",
+    "customer": "Laura",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "09-09-2025"
+  },
+  {
+    "id": 113,
+    "title": "Order tracking not updating",
+    "description": "Shipment tracking stuck at 'Processing'.",
+    "customer": "Mike",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "08-09-2025"
+  },
+  {
+    "id": 114,
+    "title": "Live chat not working",
+    "description": "Support chat widget not opening on website.",
+    "customer": "Nina",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "07-09-2025"
+  },
+  {
+    "id": 115,
+    "title": "Report download error",
+    "description": "Export to CSV option throws an error.",
+    "customer": "Oscar",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "06-09-2025"
+  }
+]
