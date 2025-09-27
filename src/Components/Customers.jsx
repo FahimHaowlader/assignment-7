@@ -91,7 +91,7 @@ const Customers = ({setProgress,setResolved}) => {
             <div className="pb-4">
                 {/* <TaskItem></TaskItem>
                 <TaskItem></TaskItem> */}
-                {tasks?.length > 0 ? tasks?.map((task, index) => <TaskItem key={index} task={task} setTasks={setTasks} setResolvedItems={setResolvedItems}/>) :
+                {tasks?.length > 0 ? tasks?.map((task, index) => <TaskItem key={index} task={task} setTasks={setTasks} setResolvedItems={setResolvedItems} setResolved={setResolved} setIssues={setIssues}  setProgress={setProgress}/>) :
                 <p className="py-3 text-gray-500">Select a ticket to add to Task Status</p>}
 
             </div>
@@ -101,7 +101,7 @@ const Customers = ({setProgress,setResolved}) => {
             <div>
                 {/* <ResolvedItem></ResolvedItem>
                 <ResolvedItem></ResolvedItem> */}
-                  {resolvedItems?.length > 0 ? resolvedItems.map((roslvedtask, index) => <ResolvedItem key={index} roslvedtask={roslvedtask} />) :
+                  {resolvedItems?.length > 0 ? resolvedItems.map((roslvedtask, index) => <ResolvedItem key={index} roslvedtask={roslvedtask}  />) :
                 <p className="py-3 text-gray-500">No resolved tasks yet.</p>}
              {/* <p className="py-3 text-gray-500">No resolved tasks yet.</p> */}
             </div>

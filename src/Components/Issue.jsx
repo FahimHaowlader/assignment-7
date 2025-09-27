@@ -1,10 +1,26 @@
 import { CiCalendar } from "react-icons/ci";
+import {  toast } from 'react-toastify';
 
 
 const Issue = ({issue,setTasks,setProgress,tasks}) => {
   console.log(issue);
   return (
     <div className="bg-white rounded-md p-4 shadow space-y-2 hover:cursor-pointer hover:shadow-2xl" onClick={() => {
+     
+      if (!tasks.find(task => task.id === issue.id)) {
+         toast.success('Tasks In-Progress', {
+              position: "top-right",
+              autoClose: 3000,
+              hideProgressBar: false,
+              closeOnClick: false,
+              pauseOnHover: true,
+              draggable: true,
+              progress: undefined,
+              theme: "light",
+            });
+      } else {
+
+      }
      setProgress(value => {
        if (tasks.find(task => task.id === issue.id)) {
           return value;
@@ -17,6 +33,7 @@ const Issue = ({issue,setTasks,setProgress,tasks}) => {
         }
         return prevTasks;
       });
+      
       
     }}>
       <div className="flex justify-between items-center">
