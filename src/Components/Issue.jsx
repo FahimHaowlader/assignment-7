@@ -5,7 +5,7 @@ const Issue = () => {
   return (
     <div className="bg-white rounded-md p-4 shadow space-y-2">
       <div className="flex justify-between items-center">
-      <h1 className="text-lg font-medium line-clamp-1 w-[68%]">Login Issues - Can't Access Account  </h1>
+      <h1 className="text-lg font-medium line-clamp-1 w-[68%] ">Login Issues - Can't Access Account  </h1>
       <p className="flex justify-between items-center gap-2 text-[rgba(11,94,6,1)] bg-[rgba(185,248,207,1)] px-3 py-1 rounded-full"><p className=" w-4 h-4 rounded-full bg-[rgba(2,165,59,1)]"></p>Open</p>  
       </div>
       <div>

@@ -1,5 +1,7 @@
 import Issue from "./Issue"
 import { CiCalendar } from "react-icons/ci";
+import TaskItem from "./TaskItem"
+import ResolvedItem from "./ResolvedItem";
 
 
 const Customers = () => {
@@ -51,12 +53,12 @@ const Customers = () => {
                 </div>
              <div className="bg-white rounded-md p-4 shadow space-y-2">
                   <div className="flex justify-between items-center">
-                  <h1 className="text-lg font-medium line-clamp-1 w-[68%]">Login Issues - Can't Access Account erfergrgfyhfttft </h1>
+                  <h1 className="text-lg font-medium line-clamp-1 w-[68%] ">Login Issues - Can't Access Account erfergrgfyhfttft </h1>
                   <p className="flex justify-between items-center gap-2 text-[rgba(156,119,0,1)] bg-[rgba(248,243,185,1)] px-3 py-1 rounded-full"><p className=" w-4 h-4 rounded-full bg-[rgba(254,187,12,1)]"></p>In- Progress</p>  
-                  </div>
+                  </div> 
                   <div>
                     <p className="line-clamp-2 text-[16px] text-gray-500">Lorem Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, alias asperiores. ipsum dolor sit, amet consectetur adipisicing elit. Accusantium, quod.</p>
-                  </div>
+                  </div> 
                   <div className="flex justify-between items-center ">
                     <div className="flex justify-between items-center gap-3">
                     <p className="text-gray-500 ">#1001</p>
@@ -70,21 +72,22 @@ const Customers = () => {
                 </div> */}
         </div>
       </div>
-      <div className="w-80 border">
+      <div className="w-80 ">
         <div>
-            <h1>Task Status</h1>
-            <div>
-                <button>All</button>
-                <button>In-Progress</button>
-                <button>Resolved</button>
+            <h1 className="text-2xl text-gray-600 font-semibold">Task Status</h1>
+            <div className="pb-4">
+                {/* <TaskItem></TaskItem>
+                <TaskItem></TaskItem> */}
+                <p className="py-3 text-gray-500">Select a ticket to add to Task Status</p>
+
             </div>
         </div>
         <div>
-            <h1>resolved Status</h1>
+            <h1 className="text-2xl text-gray-600 font-semibold">Resolved Status</h1>
             <div>
-                <button>All</button>
-                <button>In-Progress</button>
-                <button>Resolved</button>
+                {/* <ResolvedItem></ResolvedItem>
+                <ResolvedItem></ResolvedItem> */}
+             <p className="py-3 text-gray-500">No resolved tasks yet.</p>
             </div>
         </div>
 
