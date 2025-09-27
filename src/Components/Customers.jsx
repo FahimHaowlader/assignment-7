@@ -6,7 +6,7 @@ import ResolvedItem from "./ResolvedItem";
 
 const Customers = () => {
   return (
-    <div className="flex justify-between px-16 py-5 gap-10">
+    <div className="flex justify-between px-16 py-5 gap-10 pb-16">
       <div className="w-[1050px] ">
         <h1 className="text-3xl font-semibold py-2">Customer Tickets</h1>
         <div className="grid grid-cols-2 gap-6">
