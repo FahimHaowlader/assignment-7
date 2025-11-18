@@ -3,7 +3,7 @@ import {  toast } from 'react-toastify';
 
 
 const Issue = ({issue,setTasks,setProgress,tasks}) => {
-  console.log(issue);
+  // console.log(issue);
   return (
     <div className="bg-white rounded-md p-1 md:p-4 shadow  space-y-1 md:space-y-2 hover:cursor-pointer hover:shadow-2xl" onClick={() => {
      
